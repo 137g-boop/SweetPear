@@ -78,7 +78,7 @@ import re
 TELEGRAM_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN_HERE"
 TAVILY_API_KEY = "tvly-YOUR_TAVILY_API_KEY_HERE"
 
-# 本地代理端口 (确保能连上 Telegram 和被墙的搜索引擎)
+# 本地代理端口 (确保能连上 Telegram 和搜索引擎)
 PROXY_URL = "[http://127.0.0.1:1082](http://127.0.0.1:1082)"
 apihelper.proxy = {'https': PROXY_URL, 'http': PROXY_URL}
 
